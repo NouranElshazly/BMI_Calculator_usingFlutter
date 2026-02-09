@@ -3,6 +3,7 @@ import 'package:bmi_calc/bmi/widgets/heightcard.dart';
 import 'package:bmi_calc/bmi/widgets/weight.dart';
 import 'package:bmi_calc/core/colors.dart';
 import 'package:flutter/material.dart';
+import 'package:bmi_calc/bmi/pages/result_screen.dart';
 
 class BmiScreen extends StatefulWidget {
   const BmiScreen({super.key});
@@ -60,7 +61,16 @@ class _BmiScreenState extends State<BmiScreen> {
                 ),
                 minimumSize: const Size(double.infinity, 60),
               ),
-              onPressed: () {},
+              onPressed: () {
+                //CALC bmi
+                double result = (weight / (height * height / 10000));
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(
+                    builder: (context) => ResultScreen(result: result),
+                  ),
+                );
+              },
               child: Text(
                 'Calculate',
                 style: TextStyle(
