@@ -5,8 +5,8 @@ A simple and modern BMI (Body Mass Index) calculator app built using Flutter. It
 ## 🖼️ Screenshots
 
 <p float="left">
-  <img src="screenshots/screen01.png" width="45%" />
-  <img src="screenshots/screen02.png" width="45%" />
+  <img src="screenshoots/screen01.png" width="45%" />
+  <img src="screenshoots/screen02.png" width="45%" />
 </p>
 
 ## 🚀 Features
