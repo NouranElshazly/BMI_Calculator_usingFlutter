@@ -43,5 +43,5 @@ BMI is a measure of body fat based on height and weight that applies to adult me
 ```bash
 git clone 
    ```bash
-   git clone https://github.com/your-username/bmi_calculator.git
+   git clone git@github.com:NouranElshazly/BMI_Calculator_usingFlutter.git
    cd bmi_calculator
